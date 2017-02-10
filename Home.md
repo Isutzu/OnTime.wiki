@@ -36,7 +36,7 @@ GIF created with [LiceCap](http://www.cockos.com/licecap/).
 
 
 
-
+[emulator](https://appetize.io/embed/e03u41zbbamge6t9urecaredy4?device=nexus5&scale=75&orientation=portrait&osVersion=7.0)
 ## Notes
 
 How to check if AlarmManager already has an alarm set?
