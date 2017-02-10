@@ -1,4 +1,4 @@
-# App Name - *OnTime*
+``# App Name - *OnTime*
 
 **OnTime** is a simple alarm application for Android.
 At work I have 30min for taking lunch so I use this app to keep track of the time
@@ -55,3 +55,5 @@ if (alarmUp)
 
 - [check if an alarm is already set up ](http://stackoverflow.com/questions/4556670/how-to-check-if-alarmmanager-already-has-an-alarm-set)
 - [Formatting Date and Time](http://stackoverflow.com/questions/2271131/display-the-current-time-and-date-in-an-android-application)
+
+<iframe src="https://appetize.io/embed/<PUBLIC KEY>?device=iphone5s&scale=100&autoplay=false&orientation=portrait&deviceColor=black" width="378px" height="800px" frameborder="0" scrolling="no"></iframe>
