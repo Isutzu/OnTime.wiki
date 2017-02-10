@@ -15,7 +15,7 @@ action button.
 
 ## Emulator
 
-<iframe src="https://appetize.io/embed/e03u41zbbamge6t9urecaredy4?device=nexus5&scale=50&autoplay=false&orientation=portrait&deviceColor=black" width="200px" height="398px" frameborder="0" scrolling="no"></iframe>
+<iframe src="https://appetize.io/embed/e03u41zbbamge6t9urecaredy4?device=nexus5&scale=65&autoplay=false&orientation=portrait&deviceColor=black" width="200px" height="398px" frameborder="0" scrolling="no"></iframe>
 
 The following **additional** features will be implemented:
 
